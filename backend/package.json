@@ -13,13 +13,14 @@
     "start": "node server.js",
     "seed": "node seeds/seed.js",
     "seed:admin": "node seeds/createAdmin.js",
-    "test": "node --test tests/ingredientInventory.test.js tests/paymentState.test.js",
+    "test": "node --test tests/ingredientInventory.test.js tests/paymentState.test.js tests/ingredientInit.test.js",
     "admin:reset-password": "node scripts/reset-admin-password.js",
     "smoke": "node scripts/smoke-test.js",
     "smoke:payments": "node scripts/smoke-payments.js",
     "generate-secret": "node -e \"console.log(require('crypto').randomBytes(48).toString('hex'))\"",
     "smoke:orders": "node scripts/smoke-orders.js",
     "inventory:init": "node scripts/init-inventory.js",
+    "ingredients:init": "node scripts/init-ingredients.js",
     "smoke:inventory": "node scripts/smoke-inventory.js"
   },
   "dependencies": {

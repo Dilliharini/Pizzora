@@ -53,6 +53,22 @@ npm run seed:admin
 
 Public sign-up can only ever create `customer` accounts; admins are created only this way.
 
+### Initialize ingredients only (safe for an existing/production database)
+
+`npm run seed` also writes categories, products and builder options. To add **only** the ingredient
+catalog to a database that is already in use, run the dedicated script instead. It touches only the
+`ingredients` collection, never modifies or deletes an existing ingredient (stock, thresholds and usage
+are preserved), matches names case-insensitively, and is safe to run repeatedly.
+
+```bash
+npm run ingredients:init              # dry run (default): prints the target database and what would be inserted
+npm run ingredients:init -- --apply   # inserts only the missing ingredients (stock 0, low-stock threshold 0)
+```
+
+Check that the printed database name matches the one in the Render logs (`[db] MongoDB connected: host/name`)
+before applying. New ingredients start at stock 0, so set their stock in Admin → Ingredients afterwards.
+Run it from a machine whose `backend/.env` points at the intended database, and never share that file.
+
 ## Run
 
 ```bash

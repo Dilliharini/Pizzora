@@ -2,7 +2,7 @@
   "name": "pizzora-frontend",
   "private": true,
   "version": "0.1.0",
-  "description": "PIZZORA \u2014 premium pizza ordering and inventory management frontend (React + Vite + Tailwind). Demo mode with mock data; backend integration ready.",
+  "description": "PIZZORA — premium pizza ordering and inventory management frontend (React + Vite + Tailwind). Demo mode with mock data; backend integration ready.",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -32,6 +32,6 @@
     "eslint-plugin-react-refresh": "^0.4.11",
     "globals": "^15.9.0",
     "tailwindcss": "^4.3.5",
-    "vite": "^5.4.2"
+    "vite": "^6.4.6"
   }
 }
